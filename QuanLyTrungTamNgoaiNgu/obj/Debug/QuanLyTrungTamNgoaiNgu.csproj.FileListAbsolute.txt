@@ -1,0 +1,151 @@
+D:\KyHoc125\Cong nghe XML\BaiCuoiKyXML\QuanLyTrungTamNgoaiNgu\bin\Debug\CSDL\TaiKhoan.xml
+D:\KyHoc125\Cong nghe XML\BaiCuoiKyXML\QuanLyTrungTamNgoaiNgu\bin\Debug\CSDL\TaiKhoan.xsd
+D:\KyHoc125\Cong nghe XML\BaiCuoiKyXML\QuanLyTrungTamNgoaiNgu\bin\Debug\QuanLyTrungTamNgoaiNgu.exe.config
+D:\KyHoc125\Cong nghe XML\BaiCuoiKyXML\QuanLyTrungTamNgoaiNgu\bin\Debug\QuanLyTrungTamNgoaiNgu.exe
+D:\KyHoc125\Cong nghe XML\BaiCuoiKyXML\QuanLyTrungTamNgoaiNgu\bin\Debug\QuanLyTrungTamNgoaiNgu.pdb
+D:\KyHoc125\Cong nghe XML\BaiCuoiKyXML\QuanLyTrungTamNgoaiNgu\bin\Debug\BouncyCastle.Cryptography.dll
+D:\KyHoc125\Cong nghe XML\BaiCuoiKyXML\QuanLyTrungTamNgoaiNgu\bin\Debug\MailKit.dll
+D:\KyHoc125\Cong nghe XML\BaiCuoiKyXML\QuanLyTrungTamNgoaiNgu\bin\Debug\MimeKit.dll
+D:\KyHoc125\Cong nghe XML\BaiCuoiKyXML\QuanLyTrungTamNgoaiNgu\bin\Debug\System.Buffers.dll
+D:\KyHoc125\Cong nghe XML\BaiCuoiKyXML\QuanLyTrungTamNgoaiNgu\bin\Debug\System.Formats.Asn1.dll
+D:\KyHoc125\Cong nghe XML\BaiCuoiKyXML\QuanLyTrungTamNgoaiNgu\bin\Debug\System.Memory.dll
+D:\KyHoc125\Cong nghe XML\BaiCuoiKyXML\QuanLyTrungTamNgoaiNgu\bin\Debug\System.Numerics.Vectors.dll
+D:\KyHoc125\Cong nghe XML\BaiCuoiKyXML\QuanLyTrungTamNgoaiNgu\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+D:\KyHoc125\Cong nghe XML\BaiCuoiKyXML\QuanLyTrungTamNgoaiNgu\bin\Debug\System.Threading.Tasks.Extensions.dll
+D:\KyHoc125\Cong nghe XML\BaiCuoiKyXML\QuanLyTrungTamNgoaiNgu\bin\Debug\System.ValueTuple.dll
+D:\KyHoc125\Cong nghe XML\BaiCuoiKyXML\QuanLyTrungTamNgoaiNgu\bin\Debug\BouncyCastle.Cryptography.xml
+D:\KyHoc125\Cong nghe XML\BaiCuoiKyXML\QuanLyTrungTamNgoaiNgu\bin\Debug\MailKit.pdb
+D:\KyHoc125\Cong nghe XML\BaiCuoiKyXML\QuanLyTrungTamNgoaiNgu\bin\Debug\MailKit.xml
+D:\KyHoc125\Cong nghe XML\BaiCuoiKyXML\QuanLyTrungTamNgoaiNgu\bin\Debug\MailKit.dll.config
+D:\KyHoc125\Cong nghe XML\BaiCuoiKyXML\QuanLyTrungTamNgoaiNgu\bin\Debug\MimeKit.pdb
+D:\KyHoc125\Cong nghe XML\BaiCuoiKyXML\QuanLyTrungTamNgoaiNgu\bin\Debug\MimeKit.xml
+D:\KyHoc125\Cong nghe XML\BaiCuoiKyXML\QuanLyTrungTamNgoaiNgu\bin\Debug\System.Buffers.xml
+D:\KyHoc125\Cong nghe XML\BaiCuoiKyXML\QuanLyTrungTamNgoaiNgu\bin\Debug\System.Formats.Asn1.xml
+D:\KyHoc125\Cong nghe XML\BaiCuoiKyXML\QuanLyTrungTamNgoaiNgu\bin\Debug\System.Memory.xml
+D:\KyHoc125\Cong nghe XML\BaiCuoiKyXML\QuanLyTrungTamNgoaiNgu\bin\Debug\System.Numerics.Vectors.xml
+D:\KyHoc125\Cong nghe XML\BaiCuoiKyXML\QuanLyTrungTamNgoaiNgu\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+D:\KyHoc125\Cong nghe XML\BaiCuoiKyXML\QuanLyTrungTamNgoaiNgu\bin\Debug\System.Threading.Tasks.Extensions.xml
+D:\KyHoc125\Cong nghe XML\BaiCuoiKyXML\QuanLyTrungTamNgoaiNgu\bin\Debug\System.ValueTuple.xml
+D:\KyHoc125\Cong nghe XML\BaiCuoiKyXML\QuanLyTrungTamNgoaiNgu\obj\Debug\QuanLyTrungTamNgoaiNgu.csproj.AssemblyReference.cache
+D:\KyHoc125\Cong nghe XML\BaiCuoiKyXML\QuanLyTrungTamNgoaiNgu\obj\Debug\QuanLyTrungTamNgoaiNgu.frmDangKy.resources
+D:\KyHoc125\Cong nghe XML\BaiCuoiKyXML\QuanLyTrungTamNgoaiNgu\obj\Debug\QuanLyTrungTamNgoaiNgu.frmDangNhap.resources
+D:\KyHoc125\Cong nghe XML\BaiCuoiKyXML\QuanLyTrungTamNgoaiNgu\obj\Debug\QuanLyTrungTamNgoaiNgu.frmQuenMatKhau.resources
+D:\KyHoc125\Cong nghe XML\BaiCuoiKyXML\QuanLyTrungTamNgoaiNgu\obj\Debug\QuanLyTrungTamNgoaiNgu.csproj.GenerateResource.cache
+D:\KyHoc125\Cong nghe XML\BaiCuoiKyXML\QuanLyTrungTamNgoaiNgu\obj\Debug\QuanLyTrungTamNgoaiNgu.csproj.CoreCompileInputs.cache
+D:\KyHoc125\Cong nghe XML\BaiCuoiKyXML\QuanLyTrungTamNgoaiNgu\obj\Debug\QuanLyTr.55D91E54.Up2Date
+D:\KyHoc125\Cong nghe XML\BaiCuoiKyXML\QuanLyTrungTamNgoaiNgu\obj\Debug\QuanLyTrungTamNgoaiNgu.exe
+D:\KyHoc125\Cong nghe XML\BaiCuoiKyXML\QuanLyTrungTamNgoaiNgu\obj\Debug\QuanLyTrungTamNgoaiNgu.pdb
+D:\KyHoc125\Cong nghe XML\BaiCuoiKyXML\QuanLyTrungTamNgoaiNgu\obj\Debug\QuanLyTrungTamNgoaiNgu.exe.config
+D:\KyHoc125\Cong nghe XML\BaiCuoiKyXML\QuanLyTrungTamNgoaiNgu\bin\Debug\CSDL\GiangVien.xml
+D:\KyHoc125\Cong nghe XML\BaiCuoiKyXML\QuanLyTrungTamNgoaiNgu\bin\Debug\CSDL\HocPhi.xml
+D:\KyHoc125\Cong nghe XML\BaiCuoiKyXML\QuanLyTrungTamNgoaiNgu\bin\Debug\CSDL\HocVien.xml
+D:\KyHoc125\Cong nghe XML\BaiCuoiKyXML\QuanLyTrungTamNgoaiNgu\bin\Debug\CSDL\KhoaHoc.xml
+D:\KyHoc125\Cong nghe XML\BaiCuoiKyXML\QuanLyTrungTamNgoaiNgu\bin\Debug\CSDL\LichHoc.xml
+D:\KyHoc125\Cong nghe XML\BaiCuoiKyXML\QuanLyTrungTamNgoaiNgu\bin\Debug\CSDL\LopHoc.xml
+E:\HK125\XML\QuanLyTrungTamNgoaiNgu\obj\Debug\QuanLyTrungTamNgoaiNgu.csproj.AssemblyReference.cache
+E:\HK125\XML\QuanLyTrungTamNgoaiNgu\obj\Debug\QuanLyTrungTamNgoaiNgu.frmDangKy.resources
+E:\HK125\XML\QuanLyTrungTamNgoaiNgu\obj\Debug\QuanLyTrungTamNgoaiNgu.frmDangNhap.resources
+E:\HK125\XML\QuanLyTrungTamNgoaiNgu\obj\Debug\QuanLyTrungTamNgoaiNgu.MainForm.resources
+E:\HK125\XML\QuanLyTrungTamNgoaiNgu\obj\Debug\QuanLyTrungTamNgoaiNgu.frmQuenMatKhau.resources
+E:\HK125\XML\QuanLyTrungTamNgoaiNgu\obj\Debug\QuanLyTrungTamNgoaiNgu.csproj.GenerateResource.cache
+E:\HK125\XML\QuanLyTrungTamNgoaiNgu\obj\Debug\QuanLyTrungTamNgoaiNgu.csproj.CoreCompileInputs.cache
+E:\HK125\XML\QuanLyTrungTamNgoaiNgu\obj\Debug\QuanLyTrungTamNgoaiNgu.exe
+E:\HK125\XML\QuanLyTrungTamNgoaiNgu\obj\Debug\QuanLyTrungTamNgoaiNgu.pdb
+E:\HK125\XML\QuanLyTrungTamNgoaiNgu\bin\Debug\CSDL\GiangVien.xml
+E:\HK125\XML\QuanLyTrungTamNgoaiNgu\bin\Debug\CSDL\HocPhi.xml
+E:\HK125\XML\QuanLyTrungTamNgoaiNgu\bin\Debug\CSDL\HocVien.xml
+E:\HK125\XML\QuanLyTrungTamNgoaiNgu\bin\Debug\CSDL\KhoaHoc.xml
+E:\HK125\XML\QuanLyTrungTamNgoaiNgu\bin\Debug\CSDL\LichHoc.xml
+E:\HK125\XML\QuanLyTrungTamNgoaiNgu\bin\Debug\CSDL\LopHoc.xml
+E:\HK125\XML\QuanLyTrungTamNgoaiNgu\bin\Debug\CSDL\TaiKhoan.xml
+E:\HK125\XML\QuanLyTrungTamNgoaiNgu\bin\Debug\CSDL\TaiKhoan.xsd
+E:\HK125\XML\QuanLyTrungTamNgoaiNgu\bin\Debug\QuanLyTrungTamNgoaiNgu.exe.config
+E:\HK125\XML\QuanLyTrungTamNgoaiNgu\bin\Debug\QuanLyTrungTamNgoaiNgu.exe
+E:\HK125\XML\QuanLyTrungTamNgoaiNgu\bin\Debug\QuanLyTrungTamNgoaiNgu.pdb
+E:\HK125\XML\QuanLyTrungTamNgoaiNgu\bin\Debug\BouncyCastle.Cryptography.dll
+E:\HK125\XML\QuanLyTrungTamNgoaiNgu\bin\Debug\MailKit.dll
+E:\HK125\XML\QuanLyTrungTamNgoaiNgu\bin\Debug\MimeKit.dll
+E:\HK125\XML\QuanLyTrungTamNgoaiNgu\bin\Debug\System.Buffers.dll
+E:\HK125\XML\QuanLyTrungTamNgoaiNgu\bin\Debug\System.Formats.Asn1.dll
+E:\HK125\XML\QuanLyTrungTamNgoaiNgu\bin\Debug\System.Memory.dll
+E:\HK125\XML\QuanLyTrungTamNgoaiNgu\bin\Debug\System.Numerics.Vectors.dll
+E:\HK125\XML\QuanLyTrungTamNgoaiNgu\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+E:\HK125\XML\QuanLyTrungTamNgoaiNgu\bin\Debug\System.Threading.Tasks.Extensions.dll
+E:\HK125\XML\QuanLyTrungTamNgoaiNgu\bin\Debug\System.ValueTuple.dll
+E:\HK125\XML\QuanLyTrungTamNgoaiNgu\bin\Debug\BouncyCastle.Cryptography.xml
+E:\HK125\XML\QuanLyTrungTamNgoaiNgu\bin\Debug\MailKit.pdb
+E:\HK125\XML\QuanLyTrungTamNgoaiNgu\bin\Debug\MailKit.xml
+E:\HK125\XML\QuanLyTrungTamNgoaiNgu\bin\Debug\MailKit.dll.config
+E:\HK125\XML\QuanLyTrungTamNgoaiNgu\bin\Debug\MimeKit.pdb
+E:\HK125\XML\QuanLyTrungTamNgoaiNgu\bin\Debug\MimeKit.xml
+E:\HK125\XML\QuanLyTrungTamNgoaiNgu\bin\Debug\System.Buffers.xml
+E:\HK125\XML\QuanLyTrungTamNgoaiNgu\bin\Debug\System.Formats.Asn1.xml
+E:\HK125\XML\QuanLyTrungTamNgoaiNgu\bin\Debug\System.Memory.xml
+E:\HK125\XML\QuanLyTrungTamNgoaiNgu\bin\Debug\System.Numerics.Vectors.xml
+E:\HK125\XML\QuanLyTrungTamNgoaiNgu\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+E:\HK125\XML\QuanLyTrungTamNgoaiNgu\bin\Debug\System.Threading.Tasks.Extensions.xml
+E:\HK125\XML\QuanLyTrungTamNgoaiNgu\bin\Debug\System.ValueTuple.xml
+E:\HK125\XML\QuanLyTrungTamNgoaiNgu\obj\Debug\QuanLyTr.55D91E54.Up2Date
+E:\HK125\XML\QuanLyTrungTamNgoaiNgu\obj\Debug\QuanLyTrungTamNgoaiNgu.QLHocVienForm.resources
+E:\HK125\XML\QuanLyTrungTamNgoaiNgu\obj\Debug\QuanLyTrungTamNgoaiNgu.QLGiangVienForm.resources
+E:\HK125\XML\QuanLyTrungTamNgoaiNgu\obj\Debug\QuanLyTrungTamNgoaiNgu.QLKhoaHocForm.resources
+E:\HK125\XML\QuanLyTrungTamNgoaiNgu\obj\Debug\QuanLyTrungTamNgoaiNgu.QLLopHocForm.resources
+E:\HK125\XML\QuanLyTrungTamNgoaiNgu\obj\Debug\QuanLyTrungTamNgoaiNgu.QLLichHocForm.resources
+E:\HK125\XML\QuanLyTrungTamNgoaiNgu\obj\Debug\QuanLyTrungTamNgoaiNgu.QLHocPhiForm.resources
+E:\HK125\XML\QuanLyTrungTamNgoaiNgu\obj\Debug\QuanLyTrungTamNgoaiNgu.exe.config
+E:\HK125\XML\QuanLyTrungTamNgoaiNgu\obj\Debug\QuanLyTrungTamNgoaiNgu.Properties.Resources.resources
+E:\HK125\XML\QuanLyTrungTamNgoaiNgu\obj\Debug\QuanLyTrungTamNgoaiNgu.BaoCaoForm.resources
+D:\QuanLyTrungTamNgoaiNgu\obj\Debug\QuanLyTrungTamNgoaiNgu.csproj.AssemblyReference.cache
+D:\QuanLyTrungTamNgoaiNgu\obj\Debug\QuanLyTrungTamNgoaiNgu.exe.config
+D:\QuanLyTrungTamNgoaiNgu\obj\Debug\QuanLyTrungTamNgoaiNgu.BaoCaoForm.resources
+D:\QuanLyTrungTamNgoaiNgu\obj\Debug\QuanLyTrungTamNgoaiNgu.frmDangKy.resources
+D:\QuanLyTrungTamNgoaiNgu\obj\Debug\QuanLyTrungTamNgoaiNgu.frmDangNhap.resources
+D:\QuanLyTrungTamNgoaiNgu\obj\Debug\QuanLyTrungTamNgoaiNgu.MainForm.resources
+D:\QuanLyTrungTamNgoaiNgu\obj\Debug\QuanLyTrungTamNgoaiNgu.frmQuenMatKhau.resources
+D:\QuanLyTrungTamNgoaiNgu\obj\Debug\QuanLyTrungTamNgoaiNgu.Properties.Resources.resources
+D:\QuanLyTrungTamNgoaiNgu\obj\Debug\QuanLyTrungTamNgoaiNgu.QLGiangVienForm.resources
+D:\QuanLyTrungTamNgoaiNgu\obj\Debug\QuanLyTrungTamNgoaiNgu.QLHocPhiForm.resources
+D:\QuanLyTrungTamNgoaiNgu\obj\Debug\QuanLyTrungTamNgoaiNgu.QLHocVienForm.resources
+D:\QuanLyTrungTamNgoaiNgu\obj\Debug\QuanLyTrungTamNgoaiNgu.QLKhoaHocForm.resources
+D:\QuanLyTrungTamNgoaiNgu\obj\Debug\QuanLyTrungTamNgoaiNgu.QLLichHocForm.resources
+D:\QuanLyTrungTamNgoaiNgu\obj\Debug\QuanLyTrungTamNgoaiNgu.QLLopHocForm.resources
+D:\QuanLyTrungTamNgoaiNgu\obj\Debug\QuanLyTrungTamNgoaiNgu.csproj.GenerateResource.cache
+D:\QuanLyTrungTamNgoaiNgu\obj\Debug\QuanLyTrungTamNgoaiNgu.csproj.CoreCompileInputs.cache
+D:\QuanLyTrungTamNgoaiNgu\obj\Debug\QuanLyTrungTamNgoaiNgu.exe
+D:\QuanLyTrungTamNgoaiNgu\obj\Debug\QuanLyTrungTamNgoaiNgu.pdb
+D:\QuanLyTrungTamNgoaiNgu\bin\Debug\CSDL\GiangVien.xml
+D:\QuanLyTrungTamNgoaiNgu\bin\Debug\CSDL\HocPhi.xml
+D:\QuanLyTrungTamNgoaiNgu\bin\Debug\CSDL\HocVien.xml
+D:\QuanLyTrungTamNgoaiNgu\bin\Debug\CSDL\KhoaHoc.xml
+D:\QuanLyTrungTamNgoaiNgu\bin\Debug\CSDL\LichHoc.xml
+D:\QuanLyTrungTamNgoaiNgu\bin\Debug\CSDL\LopHoc.xml
+D:\QuanLyTrungTamNgoaiNgu\bin\Debug\CSDL\TaiKhoan.xml
+D:\QuanLyTrungTamNgoaiNgu\bin\Debug\CSDL\TaiKhoan.xsd
+D:\QuanLyTrungTamNgoaiNgu\bin\Debug\QuanLyTrungTamNgoaiNgu.exe.config
+D:\QuanLyTrungTamNgoaiNgu\bin\Debug\QuanLyTrungTamNgoaiNgu.exe
+D:\QuanLyTrungTamNgoaiNgu\bin\Debug\QuanLyTrungTamNgoaiNgu.pdb
+D:\QuanLyTrungTamNgoaiNgu\bin\Debug\BouncyCastle.Cryptography.dll
+D:\QuanLyTrungTamNgoaiNgu\bin\Debug\Guna.UI2.dll
+D:\QuanLyTrungTamNgoaiNgu\bin\Debug\MailKit.dll
+D:\QuanLyTrungTamNgoaiNgu\bin\Debug\MimeKit.dll
+D:\QuanLyTrungTamNgoaiNgu\bin\Debug\System.Buffers.dll
+D:\QuanLyTrungTamNgoaiNgu\bin\Debug\System.Formats.Asn1.dll
+D:\QuanLyTrungTamNgoaiNgu\bin\Debug\System.Memory.dll
+D:\QuanLyTrungTamNgoaiNgu\bin\Debug\System.Numerics.Vectors.dll
+D:\QuanLyTrungTamNgoaiNgu\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+D:\QuanLyTrungTamNgoaiNgu\bin\Debug\System.Threading.Tasks.Extensions.dll
+D:\QuanLyTrungTamNgoaiNgu\bin\Debug\System.ValueTuple.dll
+D:\QuanLyTrungTamNgoaiNgu\bin\Debug\BouncyCastle.Cryptography.xml
+D:\QuanLyTrungTamNgoaiNgu\bin\Debug\MailKit.pdb
+D:\QuanLyTrungTamNgoaiNgu\bin\Debug\MailKit.xml
+D:\QuanLyTrungTamNgoaiNgu\bin\Debug\MailKit.dll.config
+D:\QuanLyTrungTamNgoaiNgu\bin\Debug\MimeKit.pdb
+D:\QuanLyTrungTamNgoaiNgu\bin\Debug\MimeKit.xml
+D:\QuanLyTrungTamNgoaiNgu\bin\Debug\System.Buffers.xml
+D:\QuanLyTrungTamNgoaiNgu\bin\Debug\System.Formats.Asn1.xml
+D:\QuanLyTrungTamNgoaiNgu\bin\Debug\System.Memory.xml
+D:\QuanLyTrungTamNgoaiNgu\bin\Debug\System.Numerics.Vectors.xml
+D:\QuanLyTrungTamNgoaiNgu\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+D:\QuanLyTrungTamNgoaiNgu\bin\Debug\System.Threading.Tasks.Extensions.xml
+D:\QuanLyTrungTamNgoaiNgu\bin\Debug\System.ValueTuple.xml
+D:\QuanLyTrungTamNgoaiNgu\obj\Debug\QuanLyTr.55D91E54.Up2Date

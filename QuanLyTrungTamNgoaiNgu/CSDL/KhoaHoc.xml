@@ -1,0 +1,20 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<KhoaHocs>
+	<KhoaHoc>
+		<MaKH>KH01</MaKH>
+		<TenKH>Tiếng Anh Cơ Bản</TenKH>
+		<TrinhDo>A1</TrinhDo>
+		<ThoiLuong>60</ThoiLuong>
+		<HocPhi>2500000</HocPhi>
+		<MoTa>Khóa học giúp học viên nắm vững nền tảng tiếng Anh cơ bản.</MoTa>
+	</KhoaHoc>
+
+	<KhoaHoc>
+		<MaKH>KH02</MaKH>
+		<TenKH>Tiếng Anh Giao Tiếp</TenKH>
+		<TrinhDo>A2</TrinhDo>
+		<ThoiLuong>80</ThoiLuong>
+		<HocPhi>3000000</HocPhi>
+		<MoTa>Khóa học nâng cao kỹ năng nghe nói và phản xạ giao tiếp.</MoTa>
+	</KhoaHoc>
+</KhoaHocs>

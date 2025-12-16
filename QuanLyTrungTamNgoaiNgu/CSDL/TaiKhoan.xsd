@@ -1,0 +1,31 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema">
+
+	<xs:element name="DanhSachTaiKhoan">
+		<xs:complexType>
+			<xs:sequence>
+				<xs:element name="TaiKhoan" minOccurs="0" maxOccurs="unbounded">
+					<xs:complexType>
+						<xs:sequence>
+							<xs:element name="TenDangNhap" type="xs:string" />
+							<xs:element name="MatKhau" type="xs:string" />
+							<xs:element name="Email" type="xs:string" />
+							<xs:element name="HoTen" type="xs:string" />
+						</xs:sequence>
+					</xs:complexType>
+				</xs:element>
+			</xs:sequence>
+		</xs:complexType>
+
+		<xs:unique name="UniqueTenDangNhap">
+			<xs:selector xpath="TaiKhoan" />
+			<xs:field xpath="TenDangNhap" />
+		</xs:unique>
+
+		<xs:unique name="UniqueEmail">
+			<xs:selector xpath="TaiKhoan" />
+			<xs:field xpath="Email" />
+		</xs:unique>
+
+	</xs:element>
+</xs:schema>

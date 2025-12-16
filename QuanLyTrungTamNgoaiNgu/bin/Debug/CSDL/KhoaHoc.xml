@@ -1,0 +1,67 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<KhoaHocs>
+    <KhoaHoc>
+        <MaKH>KH01</MaKH>
+        <TenKH>Tiếng Anh Cơ Bản</TenKH>
+        <TrinhDo>A1</TrinhDo>
+        <ThoiLuong>60</ThoiLuong>
+        <HocPhi>2500000</HocPhi>
+        <MoTa>Khóa học giúp học viên nắm vững nền tảng tiếng Anh cơ bản.</MoTa>
+    </KhoaHoc>
+    <KhoaHoc>
+        <MaKH>KH02</MaKH>
+        <TenKH>Tiếng Anh Giao Tiếp</TenKH>
+        <TrinhDo>A2</TrinhDo>
+        <ThoiLuong>80</ThoiLuong>
+        <HocPhi>3000000</HocPhi>
+        <MoTa>Khóa học nâng cao kỹ năng nghe nói và phản xạ giao tiếp.</MoTa>
+    </KhoaHoc>
+    <KhoaHoc>
+        <MaKH>KH03</MaKH>
+        <TenKH>Tiếng Anh Tiền Trung Cấp</TenKH>
+        <TrinhDo>B1</TrinhDo>
+        <ThoiLuong>90</ThoiLuong>
+        <HocPhi>3500000</HocPhi>
+        <MoTa>Xây dựng ngữ pháp và từ vựng phức tạp, luyện tập viết đoạn văn.</MoTa>
+    </KhoaHoc>
+    <KhoaHoc>
+        <MaKH>KH04</MaKH>
+        <TenKH>Tiếng Anh Trung Cấp</TenKH>
+        <TrinhDo>B2</TrinhDo>
+        <ThoiLuong>100</ThoiLuong>
+        <HocPhi>4000000</HocPhi>
+        <MoTa>Phát triển khả năng sử dụng ngôn ngữ linh hoạt trong nhiều tình huống.</MoTa>
+    </KhoaHoc>
+    <KhoaHoc>
+        <MaKH>KH05</MaKH>
+        <TenKH>Luyện Thi IELTS Cấp Tốc</TenKH>
+        <TrinhDo>IELTS 5.0+</TrinhDo>
+        <ThoiLuong>120</ThoiLuong>
+        <HocPhi>4500000</HocPhi>
+        <MoTa>Tập trung vào chiến lược làm bài thi IELTS, đạt band điểm từ 5.0 trở lên.</MoTa>
+    </KhoaHoc>
+    <KhoaHoc>
+        <MaKH>KH06</MaKH>
+        <TenKH>Luyện Thi IELTS Nâng Cao</TenKH>
+        <TrinhDo>IELTS 6.5+</TrinhDo>
+        <ThoiLuong>150</ThoiLuong>
+        <HocPhi>6000000</HocPhi>
+        <MoTa>Đào sâu kỹ năng học thuật, hướng đến band điểm cao từ 6.5 trở lên.</MoTa>
+    </KhoaHoc>
+    <KhoaHoc>
+        <MaKH>KH07</MaKH>
+        <TenKH>Luyện Thi TOEIC 600+</TenKH>
+        <TrinhDo>TOEIC</TrinhDo>
+        <ThoiLuong>75</ThoiLuong>
+        <HocPhi>3200000</HocPhi>
+        <MoTa>Tập trung vào hai kỹ năng Nghe và Đọc để đạt điểm TOEIC trên 600.</MoTa>
+    </KhoaHoc>
+    <KhoaHoc>
+        <MaKH>KH08</MaKH>
+        <TenKH>Tiếng Anh Doanh Nghiệp</TenKH>
+        <TrinhDo>B2</TrinhDo>
+        <ThoiLuong>90</ThoiLuong>
+        <HocPhi>4200000</HocPhi>
+        <MoTa>Học tiếng Anh sử dụng trong môi trường công sở, viết email và thuyết trình.</MoTa>
+    </KhoaHoc>
+</KhoaHocs>

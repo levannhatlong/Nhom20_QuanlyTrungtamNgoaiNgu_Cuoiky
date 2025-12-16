@@ -1,0 +1,18 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LichHocs>
+	<LichHoc>
+		<MaLich>LH001</MaLich>
+		<MaLop>LH01</MaLop>
+		<NgayHoc>2025-10-28</NgayHoc>
+		<CaHoc>Sáng</CaHoc>
+		<PhongHoc>P101</PhongHoc>
+	</LichHoc>
+
+	<LichHoc>
+		<MaLich>LH002</MaLich>
+		<MaLop>LH02</MaLop>
+		<NgayHoc>2025-10-29</NgayHoc>
+		<CaHoc>Tối</CaHoc>
+		<PhongHoc>P202</PhongHoc>
+	</LichHoc>
+</LichHocs>

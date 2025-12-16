@@ -1,0 +1,26 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<HocViens>
+	<HocVien>
+		<MaHV>HV001</MaHV>
+		<HoTen>Nguyen Van A</HoTen>
+		<NgaySinh>2002-05-12</NgaySinh>
+		<GioiTinh>Nam</GioiTinh>
+		<DiaChi>Hà Nội</DiaChi>
+		<SDT>0912345678</SDT>
+		<Email>vana@gmail.com</Email>
+		<KhoaHoc>KH01</KhoaHoc>
+		<LopHoc>LH01</LopHoc>
+	</HocVien>
+
+	<HocVien>
+		<MaHV>HV002</MaHV>
+		<HoTen>Tran Thi B</HoTen>
+		<NgaySinh>2003-09-02</NgaySinh>
+		<GioiTinh>Nữ</GioiTinh>
+		<DiaChi>TP.HCM</DiaChi>
+		<SDT>0988776655</SDT>
+		<Email>thib@gmail.com</Email>
+		<KhoaHoc>KH02</KhoaHoc>
+		<LopHoc>LH02</LopHoc>
+	</HocVien>
+</HocViens>

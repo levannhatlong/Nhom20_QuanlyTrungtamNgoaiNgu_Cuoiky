@@ -1,0 +1,27 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TaiKhoans>
+  <TaiKhoan>
+    <TenDangNhap>theu</TenDangNhap>
+    <MatKhau>6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b</MatKhau>
+    <Email>thieu@gmail.com</Email>
+    <HoTen>thieu</HoTen>
+  </TaiKhoan>
+  <TaiKhoan>
+    <TenDangNhap>1</TenDangNhap>
+    <MatKhau>6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b</MatKhau>
+    <Email>nvt@gmail.com</Email>
+    <HoTen>1</HoTen>
+  </TaiKhoan>
+  <TaiKhoan>
+    <TenDangNhap>2</TenDangNhap>
+    <MatKhau>6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b</MatKhau>
+    <Email>23@gmail.com</Email>
+    <HoTen>1</HoTen>
+  </TaiKhoan>
+  <TaiKhoan>
+    <TenDangNhap>long</TenDangNhap>
+    <MatKhau>a665a45920422f9d417e4867efdc4fb8a04a1f3fff1fa07e998e86f7f7a27ae3</MatKhau>
+    <Email>nminhhoang769@gmail.com</Email>
+    <HoTen>long</HoTen>
+  </TaiKhoan>
+</TaiKhoans>

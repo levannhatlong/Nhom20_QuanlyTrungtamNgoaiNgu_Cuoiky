@@ -1,0 +1,22 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<GiangViens>
+	<GiangVien>
+		<MaGV>GV001</MaGV>
+		<HoTen>Le Thi Hoa</HoTen>
+		<NgaySinh>1988-03-20</NgaySinh>
+		<GioiTinh>Nữ</GioiTinh>
+		<ChuyenMon>Tiếng Anh Giao Tiếp</ChuyenMon>
+		<Email>hoa@gmail.com</Email>
+		<SDT>0909998888</SDT>
+	</GiangVien>
+
+	<GiangVien>
+		<MaGV>GV002</MaGV>
+		<HoTen>Pham Van Minh</HoTen>
+		<NgaySinh>1990-11-05</NgaySinh>
+		<GioiTinh>Nam</GioiTinh>
+		<ChuyenMon>IELTS</ChuyenMon>
+		<Email>minh@gmail.com</Email>
+		<SDT>0901234567</SDT>
+	</GiangVien>
+</GiangViens>

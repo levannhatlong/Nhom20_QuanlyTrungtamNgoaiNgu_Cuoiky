@@ -1,0 +1,75 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LopHocs>
+    <LopHoc>
+        <MaLop>LH01</MaLop>
+        <TenLop>Tiếng Anh Cơ Bản Sáng</TenLop>
+        <KhoaHoc>KH01</KhoaHoc>
+        <GiangVien>GV001</GiangVien>
+        <SoHocVien>25</SoHocVien>
+        <ThoiGianHoc>Thứ 2 - 4 - 6 (8h00 - 10h00)</ThoiGianHoc>
+        <PhongHoc>P101</PhongHoc>
+    </LopHoc>
+    <LopHoc>
+        <MaLop>LH02</MaLop>
+        <TenLop>Tiếng Anh Giao Tiếp Tối</TenLop>
+        <KhoaHoc>KH02</KhoaHoc>
+        <GiangVien>GV002</GiangVien>
+        <SoHocVien>20</SoHocVien>
+        <ThoiGianHoc>Thứ 3 - 5 - 7 (18h00 - 20h00)</ThoiGianHoc>
+        <PhongHoc>P202</PhongHoc>
+    </LopHoc>
+    <LopHoc>
+        <MaLop>LH03</MaLop>
+        <TenLop>Tiền Trung Cấp Chiều</TenLop>
+        <KhoaHoc>KH03</KhoaHoc>
+        <GiangVien>GV003</GiangVien>
+        <SoHocVien>28</SoHocVien>
+        <ThoiGianHoc>Thứ 2 - 4 - 6 (14h00 - 16h00)</ThoiGianHoc>
+        <PhongHoc>P301</PhongHoc>
+    </LopHoc>
+    <LopHoc>
+        <MaLop>LH04</MaLop>
+        <TenLop>Trung Cấp Cuối Tuần</TenLop>
+        <KhoaHoc>KH04</KhoaHoc>
+        <GiangVien>GV004</GiangVien>
+        <SoHocVien>15</SoHocVien>
+        <ThoiGianHoc>Thứ 7 - Chủ Nhật (9h00 - 11h30)</ThoiGianHoc>
+        <PhongHoc>P402</PhongHoc>
+    </LopHoc>
+    <LopHoc>
+        <MaLop>LH05</MaLop>
+        <TenLop>IELTS Cấp Tốc Sáng</TenLop>
+        <KhoaHoc>KH05</KhoaHoc>
+        <GiangVien>GV005</GiangVien>
+        <SoHocVien>22</SoHocVien>
+        <ThoiGianHoc>Thứ 3 - 5 - 7 (8h00 - 10h30)</ThoiGianHoc>
+        <PhongHoc>P501</PhongHoc>
+    </LopHoc>
+    <LopHoc>
+        <MaLop>LH06</MaLop>
+        <TenLop>IELTS Nâng Cao Tối</TenLop>
+        <KhoaHoc>KH06</KhoaHoc>
+        <GiangVien>GV006</GiangVien>
+        <SoHocVien>18</SoHocVien>
+        <ThoiGianHoc>Thứ 2 - 4 - 6 (19h00 - 21h30)</ThoiGianHoc>
+        <PhongHoc>P602</PhongHoc>
+    </LopHoc>
+    <LopHoc>
+        <MaLop>LH07</MaLop>
+        <TenLop>TOEIC 600+ Tối</TenLop>
+        <KhoaHoc>KH07</KhoaHoc>
+        <GiangVien>GV007</GiangVien>
+        <SoHocVien>30</SoHocVien>
+        <ThoiGianHoc>Thứ 3 - 5 - 7 (18h30 - 20h30)</ThoiGianHoc>
+        <PhongHoc>P701</PhongHoc>
+    </LopHoc>
+    <LopHoc>
+        <MaLop>LH08</MaLop>
+        <TenLop>Tiếng Anh Doanh Nghiệp</TenLop>
+        <KhoaHoc>KH08</KhoaHoc>
+        <GiangVien>GV008</GiangVien>
+        <SoHocVien>12</SoHocVien>
+        <ThoiGianHoc>Thứ 4 (18h00 - 21h00)</ThoiGianHoc>
+        <PhongHoc>P802</PhongHoc>
+    </LopHoc>
+</LopHocs>

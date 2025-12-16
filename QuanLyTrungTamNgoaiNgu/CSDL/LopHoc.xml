@@ -1,0 +1,22 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LopHocs>
+	<LopHoc>
+		<MaLop>LH01</MaLop>
+		<TenLop>Tiếng Anh Cơ Bản Sáng</TenLop>
+		<KhoaHoc>KH01</KhoaHoc>
+		<GiangVien>GV001</GiangVien>
+		<SoHocVien>25</SoHocVien>
+		<ThoiGianHoc>Thứ 2 - 4 - 6 (8h00 - 10h00)</ThoiGianHoc>
+		<PhongHoc>P101</PhongHoc>
+	</LopHoc>
+
+	<LopHoc>
+		<MaLop>LH02</MaLop>
+		<TenLop>Tiếng Anh Giao Tiếp Tối</TenLop>
+		<KhoaHoc>KH02</KhoaHoc>
+		<GiangVien>GV002</GiangVien>
+		<SoHocVien>20</SoHocVien>
+		<ThoiGianHoc>Thứ 3 - 5 - 7 (18h00 - 20h00)</ThoiGianHoc>
+		<PhongHoc>P202</PhongHoc>
+	</LopHoc>
+</LopHocs>

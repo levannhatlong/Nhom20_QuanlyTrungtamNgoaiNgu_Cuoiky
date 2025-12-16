@@ -1,0 +1,234 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<HocPhis>
+    <HocPhi>
+        <MaHV>HV001</MaHV>
+        <KhoaHoc>KH01</KhoaHoc>
+        <SoTien>2500000</SoTien>
+        <NgayDong>2025-10-20</NgayDong>
+        <TrangThai>Đã đóng</TrangThai>
+    </HocPhi>
+    <HocPhi>
+        <MaHV>HV009</MaHV>
+        <KhoaHoc>KH01</KhoaHoc>
+        <SoTien>2500000</SoTien>
+        <NgayDong>2025-11-20</NgayDong>
+        <TrangThai>Đã đóng</TrangThai>
+    </HocPhi>
+    <HocPhi>
+        <MaHV>HV017</MaHV>
+        <KhoaHoc>KH01</KhoaHoc>
+        <SoTien>2500000</SoTien>
+        <NgayDong></NgayDong>
+        <TrangThai>Chưa đóng</TrangThai>
+    </HocPhi>
+    <HocPhi>
+        <MaHV>HV025</MaHV>
+        <KhoaHoc>KH01</KhoaHoc>
+        <SoTien>2500000</SoTien>
+        <NgayDong>2026-01-15</NgayDong>
+        <TrangThai>Đã đóng</TrangThai>
+    </HocPhi>
+
+    <HocPhi>
+        <MaHV>HV002</MaHV>
+        <KhoaHoc>KH02</KhoaHoc>
+        <SoTien>3000000</SoTien>
+        <NgayDong></NgayDong>
+        <TrangThai>Chưa đóng</TrangThai>
+    </HocPhi>
+    <HocPhi>
+        <MaHV>HV010</MaHV>
+        <KhoaHoc>KH02</KhoaHoc>
+        <SoTien>3000000</SoTien>
+        <NgayDong>2025-11-25</NgayDong>
+        <TrangThai>Đã đóng</TrangThai>
+    </HocPhi>
+    <HocPhi>
+        <MaHV>HV018</MaHV>
+        <KhoaHoc>KH02</KhoaHoc>
+        <SoTien>3000000</SoTien>
+        <NgayDong>2025-12-15</NgayDong>
+        <TrangThai>Đã đóng</TrangThai>
+    </HocPhi>
+    <HocPhi>
+        <MaHV>HV026</MaHV>
+        <KhoaHoc>KH02</KhoaHoc>
+        <SoTien>3000000</SoTien>
+        <NgayDong></NgayDong>
+        <TrangThai>Chưa đóng</TrangThai>
+    </HocPhi>
+
+    <HocPhi>
+        <MaHV>HV003</MaHV>
+        <KhoaHoc>KH03</KhoaHoc>
+        <SoTien>3500000</SoTien>
+        <NgayDong>2025-11-01</NgayDong>
+        <TrangThai>Đã đóng</TrangThai>
+    </HocPhi>
+    <HocPhi>
+        <MaHV>HV011</MaHV>
+        <KhoaHoc>KH03</KhoaHoc>
+        <SoTien>3500000</SoTien>
+        <NgayDong></NgayDong>
+        <TrangThai>Chưa đóng</TrangThai>
+    </HocPhi>
+    <HocPhi>
+        <MaHV>HV019</MaHV>
+        <KhoaHoc>KH03</KhoaHoc>
+        <SoTien>3500000</SoTien>
+        <NgayDong>2025-12-20</NgayDong>
+        <TrangThai>Đã đóng</TrangThai>
+    </HocPhi>
+    <HocPhi>
+        <MaHV>HV027</MaHV>
+        <KhoaHoc>KH03</KhoaHoc>
+        <SoTien>3500000</SoTien>
+        <NgayDong>2026-01-20</NgayDong>
+        <TrangThai>Đã đóng</TrangThai>
+    </HocPhi>
+    
+    <HocPhi>
+        <MaHV>HV004</MaHV>
+        <KhoaHoc>KH04</KhoaHoc>
+        <SoTien>4000000</SoTien>
+        <NgayDong>2025-11-05</NgayDong>
+        <TrangThai>Đã đóng</TrangThai>
+    </HocPhi>
+    <HocPhi>
+        <MaHV>HV012</MaHV>
+        <KhoaHoc>KH04</KhoaHoc>
+        <SoTien>4000000</SoTien>
+        <NgayDong>2025-11-29</NgayDong>
+        <TrangThai>Đã đóng</TrangThai>
+    </HocPhi>
+    <HocPhi>
+        <MaHV>HV020</MaHV>
+        <KhoaHoc>KH04</KhoaHoc>
+        <SoTien>4000000</SoTien>
+        <NgayDong></NgayDong>
+        <TrangThai>Chưa đóng</TrangThai>
+    </HocPhi>
+    <HocPhi>
+        <MaHV>HV028</MaHV>
+        <KhoaHoc>KH04</KhoaHoc>
+        <SoTien>4000000</SoTien>
+        <NgayDong>2026-01-25</NgayDong>
+        <TrangThai>Đã đóng</TrangThai>
+    </HocPhi>
+
+    <HocPhi>
+        <MaHV>HV005</MaHV>
+        <KhoaHoc>KH05</KhoaHoc>
+        <SoTien>4500000</SoTien>
+        <NgayDong></NgayDong>
+        <TrangThai>Chưa đóng</TrangThai>
+    </HocPhi>
+    <HocPhi>
+        <MaHV>HV013</MaHV>
+        <KhoaHoc>KH05</KhoaHoc>
+        <SoTien>4500000</SoTien>
+        <NgayDong>2025-12-01</NgayDong>
+        <TrangThai>Đã đóng</TrangThai>
+    </HocPhi>
+    <HocPhi>
+        <MaHV>HV021</MaHV>
+        <KhoaHoc>KH05</KhoaHoc>
+        <SoTien>4500000</SoTien>
+        <NgayDong>2026-01-01</NgayDong>
+        <TrangThai>Đã đóng</TrangThai>
+    </HocPhi>
+    <HocPhi>
+        <MaHV>HV029</MaHV>
+        <KhoaHoc>KH05</KhoaHoc>
+        <SoTien>4500000</SoTien>
+        <NgayDong></NgayDong>
+        <TrangThai>Chưa đóng</TrangThai>
+    </HocPhi>
+
+    <HocPhi>
+        <MaHV>HV006</MaHV>
+        <KhoaHoc>KH06</KhoaHoc>
+        <SoTien>6000000</SoTien>
+        <NgayDong>2025-11-10</NgayDong>
+        <TrangThai>Đã đóng</TrangThai>
+    </HocPhi>
+    <HocPhi>
+        <MaHV>HV014</MaHV>
+        <KhoaHoc>KH06</KhoaHoc>
+        <SoTien>6000000</SoTien>
+        <NgayDong></NgayDong>
+        <TrangThai>Chưa đóng</TrangThai>
+    </HocPhi>
+    <HocPhi>
+        <MaHV>HV022</MaHV>
+        <KhoaHoc>KH06</KhoaHoc>
+        <SoTien>6000000</SoTien>
+        <NgayDong>2026-01-05</NgayDong>
+        <TrangThai>Đã đóng</TrangThai>
+    </HocPhi>
+    <HocPhi>
+        <MaHV>HV030</MaHV>
+        <KhoaHoc>KH06</KhoaHoc>
+        <SoTien>6000000</SoTien>
+        <NgayDong>2026-01-30</NgayDong>
+        <TrangThai>Đã đóng</TrangThai>
+    </HocPhi>
+    
+    <HocPhi>
+        <MaHV>HV007</MaHV>
+        <KhoaHoc>KH07</KhoaHoc>
+        <SoTien>3200000</SoTien>
+        <NgayDong>2025-11-15</NgayDong>
+        <TrangThai>Đã đóng</TrangThai>
+    </HocPhi>
+    <HocPhi>
+        <MaHV>HV015</MaHV>
+        <KhoaHoc>KH07</KhoaHoc>
+        <SoTien>3200000</SoTien>
+        <NgayDong>2025-12-05</NgayDong>
+        <TrangThai>Đã đóng</TrangThai>
+    </HocPhi>
+    <HocPhi>
+        <MaHV>HV023</MaHV>
+        <KhoaHoc>KH07</KhoaHoc>
+        <SoTien>3200000</SoTien>
+        <NgayDong></NgayDong>
+        <TrangThai>Chưa đóng</TrangThai>
+    </HocPhi>
+    <HocPhi>
+        <MaHV>HV031</MaHV>
+        <KhoaHoc>KH07</KhoaHoc>
+        <SoTien>3200000</SoTien>
+        <NgayDong>2026-02-01</NgayDong>
+        <TrangThai>Đã đóng</TrangThai>
+    </HocPhi>
+
+    <HocPhi>
+        <MaHV>HV008</MaHV>
+        <KhoaHoc>KH08</KhoaHoc>
+        <SoTien>4200000</SoTien>
+        <NgayDong></NgayDong>
+        <TrangThai>Chưa đóng</TrangThai>
+    </HocPhi>
+    <HocPhi>
+        <MaHV>HV016</MaHV>
+        <KhoaHoc>KH08</KhoaHoc>
+        <SoTien>4200000</SoTien>
+        <NgayDong>2025-12-10</NgayDong>
+        <TrangThai>Đã đóng</TrangThai>
+    </HocPhi>
+    <HocPhi>
+        <MaHV>HV024</MaHV>
+        <KhoaHoc>KH08</KhoaHoc>
+        <SoTien>4200000</SoTien>
+        <NgayDong>2026-01-10</NgayDong>
+        <TrangThai>Đã đóng</TrangThai>
+    </HocPhi>
+    <HocPhi>
+        <MaHV>HV032</MaHV>
+        <KhoaHoc>KH08</KhoaHoc>
+        <SoTien>4200000</SoTien>
+        <NgayDong></NgayDong>
+        <TrangThai>Chưa đóng</TrangThai>
+    </HocPhi>
+</HocPhis>

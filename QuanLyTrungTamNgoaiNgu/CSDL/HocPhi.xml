@@ -1,0 +1,18 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<HocPhis>
+	<HocPhi>
+		<MaHV>HV001</MaHV>
+		<KhoaHoc>KH01</KhoaHoc>
+		<SoTien>2500000</SoTien>
+		<NgayDong>2025-10-20</NgayDong>
+		<TrangThai>Đã đóng</TrangThai>
+	</HocPhi>
+
+	<HocPhi>
+		<MaHV>HV002</MaHV>
+		<KhoaHoc>KH02</KhoaHoc>
+		<SoTien>3000000</SoTien>
+		<NgayDong></NgayDong>
+		<TrangThai>Chưa đóng</TrangThai>
+	</HocPhi>
+</HocPhis>

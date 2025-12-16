@@ -1,0 +1,553 @@
+<?xml version="1.0" standalone="yes"?>
+<HocViens>
+    <HocVien>
+        <MaHV>HV001</MaHV>
+        <HoTen>Nguyen Van A</HoTen>
+        <NgaySinh>5/12/2002 12:00:00 AM</NgaySinh>
+        <GioiTinh>Nữ</GioiTinh>
+        <DiaChi>Hà Nội</DiaChi>
+        <SDT>0912345678</SDT>
+        <Email>vana@gmail.com</Email>
+        <KhoaHoc>KH01</KhoaHoc>
+        <LopHoc>LH01</LopHoc>
+    </HocVien>
+    <HocVien>
+        <MaHV>HV002</MaHV>
+        <HoTen>Tran Thi B</HoTen>
+        <NgaySinh>9/2/2003 12:00:00 AM</NgaySinh>
+        <GioiTinh>Nữ</GioiTinh>
+        <DiaChi>TP.HCM</DiaChi>
+        <SDT>9988776655</SDT>
+        <Email>thib@gmail.com</Email>
+        <KhoaHoc>KH02</KhoaHoc>
+        <LopHoc>LH02</LopHoc>
+    </HocVien>
+    <HocVien>
+        <MaHV>HV003</MaHV>
+        <HoTen>Hoang Minh Thieu</HoTen>
+        <NgaySinh>8/1/2005 12:00:00 AM</NgaySinh>
+        <GioiTinh>Nam</GioiTinh>
+        <DiaChi>Đà Nẵng</DiaChi>
+        <SDT>1111111111</SDT>
+        <Email>thieu@gmail.com</Email>
+        <KhoaHoc>KH03</KhoaHoc>
+        <LopHoc>LH03</LopHoc>
+    </HocVien>
+    <HocVien>
+        <MaHV>HV004</MaHV>
+        <HoTen>Le Van C</HoTen>
+        <NgaySinh>1/10/2001 12:00:00 AM</NgaySinh>
+        <GioiTinh>Nam</GioiTinh>
+        <DiaChi>Hải Phòng</DiaChi>
+        <SDT>0901230004</SDT>
+        <Email>vanc@email.com</Email>
+        <KhoaHoc>KH04</KhoaHoc>
+        <LopHoc>LH04</LopHoc>
+    </HocVien>
+    <HocVien>
+        <MaHV>HV005</MaHV>
+        <HoTen>Pham Thi D</HoTen>
+        <NgaySinh>3/5/2004 12:00:00 AM</NgaySinh>
+        <GioiTinh>Nữ</GioiTinh>
+        <DiaChi>Cần Thơ</DiaChi>
+        <SDT>0902340005</SDT>
+        <Email>thid@email.com</Email>
+        <KhoaHoc>KH05</KhoaHoc>
+        <LopHoc>LH05</LopHoc>
+    </HocVien>
+    <HocVien>
+        <MaHV>HV006</MaHV>
+        <HoTen>Nguyen Van E</HoTen>
+        <NgaySinh>11/15/2000 12:00:00 AM</NgaySinh>
+        <GioiTinh>Nam</GioiTinh>
+        <DiaChi>Đồng Nai</DiaChi>
+        <SDT>0903450006</SDT>
+        <Email>vane@email.com</Email>
+        <KhoaHoc>KH06</KhoaHoc>
+        <LopHoc>LH06</LopHoc>
+    </HocVien>
+    <HocVien>
+        <MaHV>HV007</MaHV>
+        <HoTen>Tran Thi F</HoTen>
+        <NgaySinh>8/20/2003 12:00:00 AM</NgaySinh>
+        <GioiTinh>Nữ</GioiTinh>
+        <DiaChi>Bình Dương</DiaChi>
+        <SDT>0904560007</SDT>
+        <Email>thif@email.com</Email>
+        <KhoaHoc>KH07</KhoaHoc>
+        <LopHoc>LH07</LopHoc>
+    </HocVien>
+    <HocVien>
+        <MaHV>HV008</MaHV>
+        <HoTen>Le Van G</HoTen>
+        <NgaySinh>2/1/2002 12:00:00 AM</NgaySinh>
+        <GioiTinh>Nam</GioiTinh>
+        <DiaChi>Huế</DiaChi>
+        <SDT>0905670008</SDT>
+        <Email>vang@email.com</Email>
+        <KhoaHoc>KH08</KhoaHoc>
+        <LopHoc>LH08</LopHoc>
+    </HocVien>
+    <HocVien>
+        <MaHV>HV009</MaHV>
+        <HoTen>Phan Thi H</HoTen>
+        <NgaySinh>7/7/2005 12:00:00 AM</NgaySinh>
+        <GioiTinh>Nữ</GioiTinh>
+        <DiaChi>Nha Trang</DiaChi>
+        <SDT>0906780009</SDT>
+        <Email>thih@email.com</Email>
+        <KhoaHoc>KH01</KhoaHoc>
+        <LopHoc>LH01</LopHoc>
+    </HocVien>
+    <HocVien>
+        <MaHV>HV010</MaHV>
+        <HoTen>Do Van I</HoTen>
+        <NgaySinh>12/25/2001 12:00:00 AM</NgaySinh>
+        <GioiTinh>Nam</GioiTinh>
+        <DiaChi>Vũng Tàu</DiaChi>
+        <SDT>0907890010</SDT>
+        <Email>vani@email.com</Email>
+        <KhoaHoc>KH02</KhoaHoc>
+        <LopHoc>LH02</LopHoc>
+    </HocVien>
+    <HocVien>
+        <MaHV>HV011</MaHV>
+        <HoTen>Hoang Thi K</HoTen>
+        <NgaySinh>4/18/2003 12:00:00 AM</NgaySinh>
+        <GioiTinh>Nữ</GioiTinh>
+        <DiaChi>Thanh Hóa</DiaChi>
+        <SDT>0908900011</SDT>
+        <Email>thik@email.com</Email>
+        <KhoaHoc>KH03</KhoaHoc>
+        <LopHoc>LH03</LopHoc>
+    </HocVien>
+    <HocVien>
+        <MaHV>HV012</MaHV>
+        <HoTen>Vu Van L</HoTen>
+        <NgaySinh>9/30/2000 12:00:00 AM</NgaySinh>
+        <GioiTinh>Nam</GioiTinh>
+        <DiaChi>Nghệ An</DiaChi>
+        <SDT>0909010012</SDT>
+        <Email>vanl@email.com</Email>
+        <KhoaHoc>KH04</KhoaHoc>
+        <LopHoc>LH04</LopHoc>
+    </HocVien>
+    <HocVien>
+        <MaHV>HV013</MaHV>
+        <HoTen>Bui Thi M</HoTen>
+        <NgaySinh>6/10/2004 12:00:00 AM</NgaySinh>
+        <GioiTinh>Nữ</GioiTinh>
+        <DiaChi>Hà Nội</DiaChi>
+        <SDT>0910120013</SDT>
+        <Email>thim@email.com</Email>
+        <KhoaHoc>KH05</KhoaHoc>
+        <LopHoc>LH05</LopHoc>
+    </HocVien>
+    <HocVien>
+        <MaHV>HV014</MaHV>
+        <HoTen>Dinh Van N</HoTen>
+        <NgaySinh>3/22/2002 12:00:00 AM</NgaySinh>
+        <GioiTinh>Nam</GioiTinh>
+        <DiaChi>TP.HCM</DiaChi>
+        <SDT>0911230014</SDT>
+        <Email>vann@email.com</Email>
+        <KhoaHoc>KH06</KhoaHoc>
+        <LopHoc>LH06</LopHoc>
+    </HocVien>
+    <HocVien>
+        <MaHV>HV015</MaHV>
+        <HoTen>Truong Thi O</HoTen>
+        <NgaySinh>1/1/2005 12:00:00 AM</NgaySinh>
+        <GioiTinh>Nữ</GioiTinh>
+        <DiaChi>Đà Nẵng</DiaChi>
+        <SDT>0912340015</SDT>
+        <Email>thio@email.com</Email>
+        <KhoaHoc>KH07</KhoaHoc>
+        <LopHoc>LH07</LopHoc>
+    </HocVien>
+    <HocVien>
+        <MaHV>HV016</MaHV>
+        <HoTen>Ngo Van P</HoTen>
+        <NgaySinh>10/10/2003 12:00:00 AM</NgaySinh>
+        <GioiTinh>Nam</GioiTinh>
+        <DiaChi>Hải Phòng</DiaChi>
+        <SDT>0913450016</SDT>
+        <Email>vanp@email.com</Email>
+        <KhoaHoc>KH08</KhoaHoc>
+        <LopHoc>LH08</LopHoc>
+    </HocVien>
+    <HocVien>
+        <MaHV>HV017</MaHV>
+        <HoTen>Nguyen Thi Q</HoTen>
+        <NgaySinh>5/5/2001 12:00:00 AM</NgaySinh>
+        <GioiTinh>Nữ</GioiTinh>
+        <DiaChi>Cần Thơ</DiaChi>
+        <SDT>0914560017</SDT>
+        <Email>thiq@email.com</Email>
+        <KhoaHoc>KH01</KhoaHoc>
+        <LopHoc>LH01</LopHoc>
+    </HocVien>
+    <HocVien>
+        <MaHV>HV018</MaHV>
+        <HoTen>Tran Van R</HoTen>
+        <NgaySinh>11/2/2004 12:00:00 AM</NgaySinh>
+        <GioiTinh>Nam</GioiTinh>
+        <DiaChi>Đồng Nai</DiaChi>
+        <SDT>0915670018</SDT>
+        <Email>vanr@email.com</Email>
+        <KhoaHoc>KH02</KhoaHoc>
+        <LopHoc>LH02</LopHoc>
+    </HocVien>
+    <HocVien>
+        <MaHV>HV019</MaHV>
+        <HoTen>Le Thi S</HoTen>
+        <NgaySinh>7/14/2002 12:00:00 AM</NgaySinh>
+        <GioiTinh>Nữ</GioiTinh>
+        <DiaChi>Bình Dương</DiaChi>
+        <SDT>0916780019</SDT>
+        <Email>this@email.com</Email>
+        <KhoaHoc>KH03</KhoaHoc>
+        <LopHoc>LH03</LopHoc>
+    </HocVien>
+    <HocVien>
+        <MaHV>HV020</MaHV>
+        <HoTen>Ho Van T</HoTen>
+        <NgaySinh>3/8/2005 12:00:00 AM</NgaySinh>
+        <GioiTinh>Nam</GioiTinh>
+        <DiaChi>Huế</DiaChi>
+        <SDT>0917890020</SDT>
+        <Email>vant@email.com</Email>
+        <KhoaHoc>KH04</KhoaHoc>
+        <LopHoc>LH04</LopHoc>
+    </HocVien>
+    <HocVien>
+        <MaHV>HV021</MaHV>
+        <HoTen>Nguyen Thi U</HoTen>
+        <NgaySinh>12/1/2003 12:00:00 AM</NgaySinh>
+        <GioiTinh>Nữ</GioiTinh>
+        <DiaChi>Nha Trang</DiaChi>
+        <SDT>0918900021</SDT>
+        <Email>thiu@email.com</Email>
+        <KhoaHoc>KH05</KhoaHoc>
+        <LopHoc>LH05</LopHoc>
+    </HocVien>
+    <HocVien>
+        <MaHV>HV022</MaHV>
+        <HoTen>Tran Van V</HoTen>
+        <NgaySinh>8/28/2001 12:00:00 AM</NgaySinh>
+        <GioiTinh>Nam</GioiTinh>
+        <DiaChi>Vũng Tàu</DiaChi>
+        <SDT>0919010022</SDT>
+        <Email>vanv@email.com</Email>
+        <KhoaHoc>KH06</KhoaHoc>
+        <LopHoc>LH06</LopHoc>
+    </HocVien>
+    <HocVien>
+        <MaHV>HV023</MaHV>
+        <HoTen>Pham Thi W</HoTen>
+        <NgaySinh>4/11/2004 12:00:00 AM</NgaySinh>
+        <GioiTinh>Nữ</GioiTinh>
+        <DiaChi>Thanh Hóa</DiaChi>
+        <SDT>0920120023</SDT>
+        <Email>thiw@email.com</Email>
+        <KhoaHoc>KH07</KhoaHoc>
+        <LopHoc>LH07</LopHoc>
+    </HocVien>
+    <HocVien>
+        <MaHV>HV024</MaHV>
+        <HoTen>Le Van X</HoTen>
+        <NgaySinh>1/20/2002 12:00:00 AM</NgaySinh>
+        <GioiTinh>Nam</GioiTinh>
+        <DiaChi>Nghệ An</DiaChi>
+        <SDT>0921230024</SDT>
+        <Email>vanx@email.com</Email>
+        <KhoaHoc>KH08</KhoaHoc>
+        <LopHoc>LH08</LopHoc>
+    </HocVien>
+    <HocVien>
+        <MaHV>HV025</MaHV>
+        <HoTen>Hoang Thi Y</HoTen>
+        <NgaySinh>9/9/2005 12:00:00 AM</NgaySinh>
+        <GioiTinh>Nữ</GioiTinh>
+        <DiaChi>Hà Nội</DiaChi>
+        <SDT>0922340025</SDT>
+        <Email>thiy@email.com</Email>
+        <KhoaHoc>KH01</KhoaHoc>
+        <LopHoc>LH01</LopHoc>
+    </HocVien>
+    <HocVien>
+        <MaHV>HV026</MaHV>
+        <HoTen>Vu Van Z</HoTen>
+        <NgaySinh>5/17/2003 12:00:00 AM</NgaySinh>
+        <GioiTinh>Nam</GioiTinh>
+        <DiaChi>TP.HCM</DiaChi>
+        <SDT>0923450026</SDT>
+        <Email>vanz@email.com</Email>
+        <KhoaHoc>KH02</KhoaHoc>
+        <LopHoc>LH02</LopHoc>
+    </HocVien>
+    <HocVien>
+        <MaHV>HV027</MaHV>
+        <HoTen>Bui Thi 1</HoTen>
+        <NgaySinh>2/14/2001 12:00:00 AM</NgaySinh>
+        <GioiTinh>Nữ</GioiTinh>
+        <DiaChi>Đà Nẵng</DiaChi>
+        <SDT>0924560027</SDT>
+        <Email>thi1@email.com</Email>
+        <KhoaHoc>KH03</KhoaHoc>
+        <LopHoc>LH03</LopHoc>
+    </HocVien>
+    <HocVien>
+        <MaHV>HV028</MaHV>
+        <HoTen>Dinh Van 2</HoTen>
+        <NgaySinh>10/29/2004 12:00:00 AM</NgaySinh>
+        <GioiTinh>Nam</GioiTinh>
+        <DiaChi>Hải Phòng</DiaChi>
+        <SDT>0925670028</SDT>
+        <Email>van2@email.com</Email>
+        <KhoaHoc>KH04</KhoaHoc>
+        <LopHoc>LH04</LopHoc>
+    </HocVien>
+    <HocVien>
+        <MaHV>HV029</MaHV>
+        <HoTen>Truong Thi 3</HoTen>
+        <NgaySinh>7/3/2002 12:00:00 AM</NgaySinh>
+        <GioiTinh>Nữ</GioiTinh>
+        <DiaChi>Cần Thơ</DiaChi>
+        <SDT>0926780029</SDT>
+        <Email>thi3@email.com</Email>
+        <KhoaHoc>KH05</KhoaHoc>
+        <LopHoc>LH05</LopHoc>
+    </HocVien>
+    <HocVien>
+        <MaHV>HV030</MaHV>
+        <HoTen>Ngo Van 4</HoTen>
+        <NgaySinh>4/27/2005 12:00:00 AM</NgaySinh>
+        <GioiTinh>Nam</GioiTinh>
+        <DiaChi>Đồng Nai</DiaChi>
+        <SDT>0927890030</SDT>
+        <Email>van4@email.com</Email>
+        <KhoaHoc>KH06</KhoaHoc>
+        <LopHoc>LH06</LopHoc>
+    </HocVien>
+    <HocVien>
+        <MaHV>HV031</MaHV>
+        <HoTen>Nguyen Thi 5</HoTen>
+        <NgaySinh>12/6/2003 12:00:00 AM</NgaySinh>
+        <GioiTinh>Nữ</GioiTinh>
+        <DiaChi>Bình Dương</DiaChi>
+        <SDT>0928900031</SDT>
+        <Email>thi5@email.com</Email>
+        <KhoaHoc>KH07</KhoaHoc>
+        <LopHoc>LH07</LopHoc>
+    </HocVien>
+    <HocVien>
+        <MaHV>HV032</MaHV>
+        <HoTen>Tran Van 6</HoTen>
+        <NgaySinh>8/19/2001 12:00:00 AM</NgaySinh>
+        <GioiTinh>Nam</GioiTinh>
+        <DiaChi>Huế</DiaChi>
+        <SDT>0929010032</SDT>
+        <Email>van6@email.com</Email>
+        <KhoaHoc>KH08</KhoaHoc>
+        <LopHoc>LH08</LopHoc>
+    </HocVien>
+    <HocVien>
+        <MaHV>HV033</MaHV>
+        <HoTen>Phan Thi 7</HoTen>
+        <NgaySinh>3/1/2004 12:00:00 AM</NgaySinh>
+        <GioiTinh>Nữ</GioiTinh>
+        <DiaChi>Nha Trang</DiaChi>
+        <SDT>0930120033</SDT>
+        <Email>thi7@email.com</Email>
+        <KhoaHoc>KH01</KhoaHoc>
+        <LopHoc>LH01</LopHoc>
+    </HocVien>
+    <HocVien>
+        <MaHV>HV034</MaHV>
+        <HoTen>Do Van 8</HoTen>
+        <NgaySinh>10/10/2002 12:00:00 AM</NgaySinh>
+        <GioiTinh>Nam</GioiTinh>
+        <DiaChi>Vũng Tàu</DiaChi>
+        <SDT>0931230034</SDT>
+        <Email>van8@email.com</Email>
+        <KhoaHoc>KH02</KhoaHoc>
+        <LopHoc>LH02</LopHoc>
+    </HocVien>
+    <HocVien>
+        <MaHV>HV035</MaHV>
+        <HoTen>Hoang Thi 9</HoTen>
+        <NgaySinh>6/20/2005 12:00:00 AM</NgaySinh>
+        <GioiTinh>Nữ</GioiTinh>
+        <DiaChi>Thanh Hóa</DiaChi>
+        <SDT>0932340035</SDT>
+        <Email>thi9@email.com</Email>
+        <KhoaHoc>KH03</KhoaHoc>
+        <LopHoc>LH03</LopHoc>
+    </HocVien>
+    <HocVien>
+        <MaHV>HV036</MaHV>
+        <HoTen>Vu Van 10</HoTen>
+        <NgaySinh>2/5/2001 12:00:00 AM</NgaySinh>
+        <GioiTinh>Nam</GioiTinh>
+        <DiaChi>Nghệ An</DiaChi>
+        <SDT>0933450036</SDT>
+        <Email>van10@email.com</Email>
+        <KhoaHoc>KH04</KhoaHoc>
+        <LopHoc>LH04</LopHoc>
+    </HocVien>
+    <HocVien>
+        <MaHV>HV037</MaHV>
+        <HoTen>Bui Thi 11</HoTen>
+        <NgaySinh>11/11/2003 12:00:00 AM</NgaySinh>
+        <GioiTinh>Nữ</GioiTinh>
+        <DiaChi>Hà Nội</DiaChi>
+        <SDT>0934560037</SDT>
+        <Email>thi11@email.com</Email>
+        <KhoaHoc>KH05</KhoaHoc>
+        <LopHoc>LH05</LopHoc>
+    </HocVien>
+    <HocVien>
+        <MaHV>HV038</MaHV>
+        <HoTen>Dinh Van 12</HoTen>
+        <NgaySinh>7/25/2000 12:00:00 AM</NgaySinh>
+        <GioiTinh>Nam</GioiTinh>
+        <DiaChi>TP.HCM</DiaChi>
+        <SDT>0935670038</SDT>
+        <Email>van12@email.com</Email>
+        <KhoaHoc>KH06</KhoaHoc>
+        <LopHoc>LH06</LopHoc>
+    </HocVien>
+    <HocVien>
+        <MaHV>HV039</MaHV>
+        <HoTen>Truong Thi 13</HoTen>
+        <NgaySinh>4/14/2004 12:00:00 AM</NgaySinh>
+        <GioiTinh>Nữ</GioiTinh>
+        <DiaChi>Đà Nẵng</DiaChi>
+        <SDT>0936780039</SDT>
+        <Email>thi13@email.com</Email>
+        <KhoaHoc>KH07</KhoaHoc>
+        <LopHoc>LH07</LopHoc>
+    </HocVien>
+    <HocVien>
+        <MaHV>HV040</MaHV>
+        <HoTen>Ngo Van 14</HoTen>
+        <NgaySinh>1/1/2002 12:00:00 AM</NgaySinh>
+        <GioiTinh>Nam</GioiTinh>
+        <DiaChi>Hải Phòng</DiaChi>
+        <SDT>0937890040</SDT>
+        <Email>van14@email.com</Email>
+        <KhoaHoc>KH08</KhoaHoc>
+        <LopHoc>LH08</LopHoc>
+    </HocVien>
+    <HocVien>
+        <MaHV>HV041</MaHV>
+        <HoTen>Nguyen Thi 15</HoTen>
+        <NgaySinh>9/2/2005 12:00:00 AM</NgaySinh>
+        <GioiTinh>Nữ</GioiTinh>
+        <DiaChi>Cần Thơ</DiaChi>
+        <SDT>0938900041</SDT>
+        <Email>thi15@email.com</Email>
+        <KhoaHoc>KH01</KhoaHoc>
+        <LopHoc>LH01</LopHoc>
+    </HocVien>
+    <HocVien>
+        <MaHV>HV042</MaHV>
+        <HoTen>Tran Van 16</HoTen>
+        <NgaySinh>5/15/2003 12:00:00 AM</NgaySinh>
+        <GioiTinh>Nam</GioiTinh>
+        <DiaChi>Đồng Nai</DiaChi>
+        <SDT>0939010042</SDT>
+        <Email>van16@email.com</Email>
+        <KhoaHoc>KH02</KhoaHoc>
+        <LopHoc>LH02</LopHoc>
+    </HocVien>
+    <HocVien>
+        <MaHV>HV043</MaHV>
+        <HoTen>Le Thi 17</HoTen>
+        <NgaySinh>2/28/2001 12:00:00 AM</NgaySinh>
+        <GioiTinh>Nữ</GioiTinh>
+        <DiaChi>Bình Dương</DiaChi>
+        <SDT>0940120043</SDT>
+        <Email>thi17@email.com</Email>
+        <KhoaHoc>KH03</KhoaHoc>
+        <LopHoc>LH03</LopHoc>
+    </HocVien>
+    <HocVien>
+        <MaHV>HV044</MaHV>
+        <HoTen>Ho Van 18</HoTen>
+        <NgaySinh>10/22/2004 12:00:00 AM</NgaySinh>
+        <GioiTinh>Nam</GioiTinh>
+        <DiaChi>Huế</DiaChi>
+        <SDT>0941230044</SDT>
+        <Email>van18@email.com</Email>
+        <KhoaHoc>KH04</KhoaHoc>
+        <LopHoc>LH04</LopHoc>
+    </HocVien>
+    <HocVien>
+        <MaHV>HV045</MaHV>
+        <HoTen>Nguyen Thi 19</HoTen>
+        <NgaySinh>6/8/2002 12:00:00 AM</NgaySinh>
+        <GioiTinh>Nữ</GioiTinh>
+        <DiaChi>Nha Trang</DiaChi>
+        <SDT>0942340045</SDT>
+        <Email>thi19@email.com</Email>
+        <KhoaHoc>KH05</KhoaHoc>
+        <LopHoc>LH05</LopHoc>
+    </HocVien>
+    <HocVien>
+        <MaHV>HV046</MaHV>
+        <HoTen>Tran Van 20</HoTen>
+        <NgaySinh>3/1/2005 12:00:00 AM</NgaySinh>
+        <GioiTinh>Nam</GioiTinh>
+        <DiaChi>Vũng Tàu</DiaChi>
+        <SDT>0943450046</SDT>
+        <Email>van20@email.com</Email>
+        <KhoaHoc>KH06</KhoaHoc>
+        <LopHoc>LH06</LopHoc>
+    </HocVien>
+    <HocVien>
+        <MaHV>HV047</MaHV>
+        <HoTen>Pham Thi 21</HoTen>
+        <NgaySinh>11/20/2003 12:00:00 AM</NgaySinh>
+        <GioiTinh>Nữ</GioiTinh>
+        <DiaChi>Thanh Hóa</DiaChi>
+        <SDT>0944560047</SDT>
+        <Email>thi21@email.com</Email>
+        <KhoaHoc>KH07</KhoaHoc>
+        <LopHoc>LH07</LopHoc>
+    </HocVien>
+    <HocVien>
+        <MaHV>HV048</MaHV>
+        <HoTen>Le Van 22</HoTen>
+        <NgaySinh>7/10/2001 12:00:00 AM</NgaySinh>
+        <GioiTinh>Nam</GioiTinh>
+        <DiaChi>Nghệ An</DiaChi>
+        <SDT>0945670048</SDT>
+        <Email>van22@email.com</Email>
+        <KhoaHoc>KH08</KhoaHoc>
+        <LopHoc>LH08</LopHoc>
+    </HocVien>
+    <HocVien>
+        <MaHV>HV049</MaHV>
+        <HoTen>Hoang Thi 23</HoTen>
+        <NgaySinh>4/4/2004 12:00:00 AM</NgaySinh>
+        <GioiTinh>Nữ</GioiTinh>
+        <DiaChi>Hà Nội</DiaChi>
+        <SDT>0946780049</SDT>
+        <Email>thi23@email.com</Email>
+        <KhoaHoc>KH01</KhoaHoc>
+        <LopHoc>LH01</LopHoc>
+    </HocVien>
+    <HocVien>
+        <MaHV>HV050</MaHV>
+        <HoTen>Vu Van 24</HoTen>
+        <NgaySinh>12/12/2002 12:00:00 AM</NgaySinh>
+        <GioiTinh>Nam</GioiTinh>
+        <DiaChi>TP.HCM</DiaChi>
+        <SDT>0947890050</SDT>
+        <Email>van24@email.com</Email>
+        <KhoaHoc>KH02</KhoaHoc>
+        <LopHoc>LH02</LopHoc>
+    </HocVien>
+</HocViens>
